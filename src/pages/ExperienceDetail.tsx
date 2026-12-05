@@ -27,26 +27,27 @@ type ExpData = {
 const experiences: Record<string, ExpData> = {
   yousee: {
     company: 'YouSee',
-    role: { da: 'Kundeservice & Administration', en: 'Customer Service & Administration' },
+    role: { da: 'Butiksadministration & varehåndtering', en: 'Store Administration & Inventory' },
     period: { da: 'IGU-forløb', en: 'IGU programme' },
     url: 'https://yousee.dk/',
     priceUrl: 'https://yousee.dk/tv/pakker',
     color: '#E4002B',
     tasks: [
       {
-        title: { da: 'Kundeservice', en: 'Customer Service' },
+        title: { da: 'Varehåndtering', en: 'Inventory & Goods' },
         items: [
-          { da: 'Daglig kundekontakt og håndtering af henvendelser', en: 'Daily customer contact and handling of inquiries' },
-          { da: 'Klar kommunikation med ikke-tekniske brugere', en: 'Clear communication with non-technical users' },
-          { da: 'Løsning af problemer relateret til TV, internet og telefoni', en: 'Resolving issues related to TV, internet and telephony' },
+          { da: 'Bestilling af varer og styr på butikkens varebeholdning', en: 'Ordering goods and keeping track of the shop\'s stock' },
+          { da: 'Afstemning af afvigelser: manglende eller overskydende varer', en: 'Reconciling discrepancies: missing or surplus items' },
+          { da: 'Varemodtagelse: kontrol af leverancer samt registrering og bogføring af mobiltelefoner, modemmer og routere i systemet', en: 'Goods receipt: checking deliveries and registering and booking mobile phones, modems and routers in the system' },
+          { da: 'Klargøring og opsætning af nye telefoner som demomodeller i butikken', en: 'Preparing and setting up new phones as demo models in the shop' },
         ],
       },
       {
-        title: { da: 'Administration', en: 'Administration' },
+        title: { da: 'Kundeordrer', en: 'Customer Orders' },
         items: [
-          { da: 'Daglig administrativ sagsbehandling', en: 'Daily administrative case processing' },
-          { da: 'Registrering og opfølgning på kundedata', en: 'Registration and follow-up on customer data' },
-          { da: 'Samarbejde på tværs af afdelinger', en: 'Cross-departmental collaboration' },
+          { da: 'Besked til kunder via systemet, når en vare kunne afhentes', en: 'Notifying customers via the system when an item was ready for pickup' },
+          { da: 'Koordinering af afhentning, eller omfordeling af varen til en anden kunde, hvis den ikke blev hentet', en: 'Coordinating pickup, or reallocating the item to another customer if it was not collected' },
+          { da: 'Hjalp indimellem kunder med spørgsmål', en: 'Occasionally helped customers with questions' },
         ],
       },
     ],
@@ -62,8 +63,10 @@ const experiences: Record<string, ExpData> = {
       {
         title: { da: 'Hardware Support', en: 'Hardware Support' },
         items: [
-          { da: 'Installation og konfiguration af Windows på arbejdsstationer', en: 'Installation and configuration of Windows on workstations' },
-          { da: 'Fejlfinding og udskiftning af hardwarekomponenter', en: 'Troubleshooting and replacement of hardware components' },
+          { da: 'Kontrollerede hvert system først, installerede den rigtige Windows-version og fandt de nødvendige installationsfiler', en: 'Checked each system first, installed the appropriate Windows version and found the required installation files' },
+          { da: 'Ofte 50+ maskiner om dagen og op til 100 ved opdatering og installation', en: 'Often 50+ machines a day, up to 100 on update and installation days' },
+          { da: 'Slettede data og indstillede BIOS', en: 'Wiped data and configured BIOS settings' },
+          { da: 'Udskiftning af hardware (RAM, harddiske) under ESD-forholdsregler, fx 20+ harddiske eller 30 RAM-moduler på en travl dag', en: 'Replaced hardware (RAM, hard drives) following ESD precautions, e.g. 20+ hard drives or 30 RAM modules on a busy day' },
           { da: 'Klargøring af nye computere til slutbrugere', en: 'Preparation of new computers for end users' },
         ],
       },
