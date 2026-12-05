@@ -82,7 +82,7 @@ const routes = [
   {
     path: '/experience/yousee',
     title: 'YouSee – Alireza Makvandi | IT-supporter',
-    description: 'Erfaring fra YouSee: kundeservice, drift og administration. Officiel anbefaling fra butikschefen.',
+    description: 'Erfaring fra YouSee: butiksadministration og varehåndtering. Officiel anbefaling fra butikschefen.',
   },
   {
     path: '/experience/fourcom',

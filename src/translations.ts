@@ -66,13 +66,13 @@ export const t = {
     },
     experience: {
       heading: 'Erfaring',
-      subheading: 'En oversigt over de steder, jeg har arbejdet og bidraget, fra teknisk support og kundeservice til frivilligt IT-arbejde i uddannelsesmiljøer.',
+      subheading: 'En oversigt over de steder, jeg har arbejdet og bidraget, fra teknisk support og butiksadministration til frivilligt IT-arbejde i uddannelsesmiljøer.',
       viewDetails: 'Se detaljer →',
       items: [
         { slug: 'aarhustech', company: 'Aarhus Tech', role: 'IT Support · Skoleoplæring', period: 'Skoleoplæring' },
         { slug: 'fourcom', company: 'Fourcom', role: 'IT Support Praktikant', period: 'Praktik' },
         { slug: 'folkehuse', company: 'Folkehuse Aarhus', role: 'IT Support · Frivillig', period: 'Frivillig' },
-        { slug: 'yousee', company: 'YouSee', role: 'Kundeservice & Administration', period: 'IGU · Arbejde' },
+        { slug: 'yousee', company: 'YouSee', role: 'Butiksadministration & varehåndtering', period: 'IGU · Arbejde' },
       ],
     },
     projects: {
@@ -188,13 +188,13 @@ export const t = {
     },
     experience: {
       heading: 'Experience',
-      subheading: 'A collection of the places I have worked and contributed, from technical support and customer service to voluntary IT work in educational environments.',
+      subheading: 'A collection of the places I have worked and contributed, from technical support and store administration to voluntary IT work in educational environments.',
       viewDetails: 'View Details →',
       items: [
         { slug: 'aarhustech', company: 'Aarhus Tech', role: 'IT Support · School Placement', period: 'School Placement' },
         { slug: 'fourcom', company: 'Fourcom', role: 'IT Support Intern', period: 'Internship' },
         { slug: 'folkehuse', company: 'Folkehuse Aarhus', role: 'IT Support · Volunteer', period: 'Volunteer' },
-        { slug: 'yousee', company: 'YouSee', role: 'Customer Service & Administration', period: 'IGU · Work' },
+        { slug: 'yousee', company: 'YouSee', role: 'Store Administration & Inventory', period: 'IGU · Work' },
       ],
     },
     projects: {

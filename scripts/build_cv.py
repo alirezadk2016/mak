@@ -76,7 +76,7 @@ li {{ font-size:8.2pt; line-height:1.4; color:#3a3a3a; margin-bottom:.5mm; }}
       <div class="c-item"><span class="c-ic">{IC_WEB}</span><div><div class="c-k">Web</div><a class="c-v" href="https://www.makvandi.dk">www.makvandi.dk</a></div></div>
       <div class="c-item"><span class="c-ic">{IC_IN}</span><div><div class="c-k">LinkedIn</div><a class="c-v" style="word-break:normal;overflow-wrap:break-word;font-size:7.5pt" href="https://dk.linkedin.com/in/alireza-makvandi-446704301">linkedin.com/in/<wbr>alireza-makvandi-<wbr>446704301</a></div></div>
       <div class="c-item"><span class="c-ic">{IC_PIN}</span><div><div class="c-k">Adresse</div><div class="c-v">Aarhus N, 8200</div><div class="c-v" style="color:#c9a96e;font-weight:600">Klar til at flytte</div></div></div>
-      <div class="c-item"><span class="c-ic">{IC_CAR}</span><div><div class="c-k">Kørekort</div><div class="c-v">B (personbil)</div></div></div>
+      <div class="c-item"><span class="c-ic">{IC_CAR}</span><div><div class="c-k">Kørekort</div><div class="c-v">B</div></div></div>
 
       <div class="s-h">Uddannelse</div><div class="s-rule"></div>
       <div class="edu-y">2024 – 2026</div>
@@ -114,7 +114,7 @@ li {{ font-size:8.2pt; line-height:1.4; color:#3a3a3a; margin-bottom:.5mm; }}
     <div class="name">Alireza Makvandi</div>
     <div class="role">IT-Supporter · Desktop Support · Aarhus</div>
     <div style="margin:1.5mm 0 0"><span class="avail">Kan tiltræde straks</span> <span class="avail" style="color:#8a6d2f;background:#f6efe0;border-color:#e3d3ae">Klar til at flytte</span></div>
-    <p class="profile"><b>Jeg er den, folk spørger, når computeren driller — nu er jeg uddannet til at bruge det professionelt.</b> Jeg er nyuddannet IT-supporter fra Aarhus Tech. Under uddannelsen har jeg ydet support til brugere på bl.a. plejehjem og skoler, og til min svendeprøve byggede jeg et komplet netværk med Windows Server, Active Directory, VLAN og firewall. Jeg har desuden næsten fire års erfaring med kundeservice fra YouSee, så jeg er vant til at hjælpe mennesker, også når der er travlt. Jeg søger en stilling som IT-supporter med on-site eller servicedesk-support tæt på brugerne.</p>
+    <p class="profile"><b>Jeg er den, folk spørger, når computeren driller — nu er jeg uddannet til at bruge det professionelt.</b> Nyuddannet IT-supporter fra Aarhus Tech med support på skoler og plejehjem og en svendeprøve med Windows Server, Active Directory, VLAN og firewall. Dertil næsten fire års butiksadministration og varehåndtering hos YouSee. Jeg søger en stilling som IT-supporter med on-site eller servicedesk-support tæt på brugerne.</p>
 
     <div class="m-h">Erhvervserfaring</div><div class="m-rule"></div>
 
@@ -132,19 +132,20 @@ li {{ font-size:8.2pt; line-height:1.4; color:#3a3a3a; margin-bottom:.5mm; }}
       <div class="j-y">aug. – okt. 2024 <span class="j-org">· Fourcom ApS</span></div>
       <div class="j-t">IT-support · Praktik</div>
       <ul>
-        <li>Klargjorde og testede arbejdsstationer med Windows-installation, ofte 40+ maskiner om dagen og op til 100 ved Windows-opdatering og -installation.</li>
-        <li>Fejlfinding og reparation af hardware, fx udskiftning af 20+ harddiske eller 30 RAM-moduler på en travl dag.</li>
+        <li>Tjekkede hvert system, installerede rigtig Windows-version og fandt installationsfiler: ofte 50+ maskiner om dagen, op til 100 ved opdatering og installation.</li>
+        <li>Slettede data, indstillede BIOS og udskiftede hardware (ESD), fx 20+ harddiske eller 30 RAM-moduler på en travl dag.</li>
         <li>Brugersupport og teknisk dokumentation.</li>
       </ul>
     </div>
 
     <div class="job">
       <div class="j-y">2017 – 2021 <span class="j-org">· YouSee / TDC</span></div>
-      <div class="j-t">Kundeservice &amp; Administration · IGU-forløb og deltidsjob</div>
+      <div class="j-t">Butiksadministration og varehåndtering · IGU og deltid</div>
       <ul>
-        <li>Kundeservice, drift og administration i butikken i næsten fire år (2017-2021).</li>
-        <li>Bogføring og praktiske IT-opgaver i butikken.</li>
-        <li>Resultat: fastholdt gennem hele perioden og modtog en skriftlig anbefaling fra butikschefen for min indsats.</li>
+        <li>Stod for varebestilling og varebeholdning; afstemte afvigelser (mangler og overskud).</li>
+        <li>Varemodtagelse: registrerede og bogførte mobiltelefoner, modemmer og routere i systemet og satte nye telefoner op som demomodeller.</li>
+        <li>Kundeordrer: underrettede kunder om afhentning og koordinerede afhentning eller omfordeling. Hjalp indimellem kunder.</li>
+        <li>Fastholdt hele perioden; skriftlig anbefaling fra butikschefen.</li>
       </ul>
     </div>
 
@@ -163,7 +164,7 @@ li {{ font-size:8.2pt; line-height:1.4; color:#3a3a3a; margin-bottom:.5mm; }}
       <ul>
         <li>Byggede et komplet netværksmiljø på VMware ESXi: to domænecontrollere (Active Directory med OU'er, grupper og GPO'er), filserver samt DNS (forward/reverse) og DHCP med scopes pr. VLAN.</li>
         <li>Konfigurerede VLAN'er pr. afdeling på switchen med routing og firewall-regler i pfSense.</li>
-        <li>Fejlfindede et VLAN-mismatch og manglende VLAN-adgang til management; testede med nslookup, gpupdate og gpresult og dokumenterede hele opsætningen.</li>
+        <li>Fejlfindede et VLAN-mismatch og manglende VLAN-adgang til management (nslookup, gpupdate, gpresult) og dokumenterede opsætningen.</li>
       </ul>
     </div>
 
