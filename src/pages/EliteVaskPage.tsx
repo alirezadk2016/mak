@@ -57,7 +57,7 @@ export default function EliteVaskPage() {
   const { lang } = useLang()
 
   return (
-    <div className="min-h-screen" style={{ background: '#0A0908' }}>
+    <main className="min-h-screen" style={{ background: '#0A0908' }}>
       {/* Header */}
       <div className="px-6 sm:px-10 py-6 flex items-center justify-between border-b border-[#E8DDD0]/10">
         <Link
@@ -205,6 +205,6 @@ export default function EliteVaskPage() {
           </div>
         </motion.div>
       </div>
-    </div>
+    </main>
   )
 }

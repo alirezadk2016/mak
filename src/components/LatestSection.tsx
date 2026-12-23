@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Car, Cloud, Rocket, Check, ArrowUpRight, Palette, Code2, Search, ShieldCheck } from 'lucide-react'
+import { Car, Briefcase, Rocket, Check, ArrowUpRight, Palette, Code2, Search, ShieldCheck } from 'lucide-react'
 import FadeIn from './FadeIn'
 import { useLang } from '../contexts/LanguageContext'
 
@@ -12,7 +12,7 @@ const copy = {
     kicker: 'lige nu',
     heading: 'Seneste',
     sub: 'Hvad jeg arbejder på og lærer, lige nu.',
-    updated: 'Opdateret november 2026',
+    updated: 'Opdateret december 2026',
     status: { done: 'Bestået', active: 'I gang', longterm: 'Vision' },
     cards: {
       license: {
@@ -22,10 +22,10 @@ const copy = {
         steps: ['Ombytning af kørekort', 'Teoriprøve', 'Køretimer', 'Køreprøve'],
       },
       m365: {
-        tag: 'Faglig udvikling',
-        title: 'Dykker ned i Microsoft 365',
-        text: 'Jeg bygger videre på min uddannelse og studerer Microsoft 365 for at blive endnu stærkere i brugeradministration og daglig support.',
-        chips: ['Microsoft 365', 'Brugeradministration', 'Daglig support'],
+        tag: 'Jobsøgning',
+        title: 'Søger fast job som IT-supporter',
+        text: 'Jeg blev færdiguddannet IT-supporter i maj 2026 og søger nu fast arbejde. Jeg kan starte straks, har dansk kørekort (B) og er åben for job i hele Danmark.',
+        chips: ['Kan starte straks', 'Hele Danmark', 'Kørekort B'],
       },
       kestro: {
         tag: 'Eget projekt',
@@ -47,7 +47,7 @@ const copy = {
     kicker: 'right now',
     heading: 'Latest',
     sub: 'What I am working on and learning at the moment.',
-    updated: 'Updated November 2026',
+    updated: 'Updated December 2026',
     status: { done: 'Passed', active: 'In progress', longterm: 'Vision' },
     cards: {
       license: {
@@ -57,10 +57,10 @@ const copy = {
         steps: ['Licence exchange', 'Theory test', 'Driving lessons', 'Driving test'],
       },
       m365: {
-        tag: 'Professional development',
-        title: 'Diving into Microsoft 365',
-        text: 'Building on my education, I am studying Microsoft 365 to get even stronger at user administration and day-to-day support.',
-        chips: ['Microsoft 365', 'User administration', 'Day-to-day support'],
+        tag: 'Job search',
+        title: 'Looking for a permanent IT supporter job',
+        text: 'I qualified as an IT supporter in May 2026 and am now looking for permanent work. I can start immediately, hold a Danish driving licence (B) and am open to jobs anywhere in Denmark.',
+        chips: ['Available now', 'Anywhere in Denmark', 'Licence B'],
       },
       kestro: {
         tag: 'Own project',
@@ -198,8 +198,8 @@ export default function LatestSection() {
           </ol>
         </Card>
 
-        {/* Microsoft 365 */}
-        <Card index={1} icon={<Cloud size={18} strokeWidth={1.7} />} tag={c.cards.m365.tag} title={c.cards.m365.title} text={c.cards.m365.text} status="active" statusLabel={c.status.active} accent="#3E9BD6">
+        {/* Job search */}
+        <Card index={1} icon={<Briefcase size={18} strokeWidth={1.7} />} tag={c.cards.m365.tag} title={c.cards.m365.title} text={c.cards.m365.text} status="active" statusLabel={c.status.active} accent="#3E9BD6">
           <div className="flex flex-wrap gap-2 mt-auto pt-1">
             {c.cards.m365.chips.map((chip) => (
               <span key={chip} className="hero-chip" style={{ opacity: 0.85 }}>{chip}</span>

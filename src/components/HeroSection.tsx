@@ -422,6 +422,7 @@ export default function HeroSection() {
                     lang === 'da' ? 'Nyuddannet 2026' : 'Newly qualified 2026',
                     'Aarhus Tech',
                     'YouSee · Fourcom',
+                    lang === 'da' ? 'Kan starte straks' : 'Available now',
                   ].map((chip) => (
                     <span key={chip} className="hero-chip">
                       {chip}

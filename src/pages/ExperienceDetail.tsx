@@ -24,6 +24,14 @@ type ExpData = {
   tasks: { title: { da: string; en: string }; items: { da: string; en: string }[] }[]
 }
 
+// Lighter tints of the brand colours for text on the dark background (WCAG AA)
+const accentText: Record<string, string> = {
+  yousee: '#FF6B83',
+  fourcom: '#6FA8F5',
+  aarhustech: '#FF9248',
+  folkehuse: '#6CC777',
+}
+
 const experiences: Record<string, ExpData> = {
   yousee: {
     company: 'YouSee',
@@ -151,6 +159,7 @@ export default function ExperienceDetail() {
   const { lang } = useLang()
   const tx = t[lang].experienceDetail
   const exp = experiences[slug ?? '']
+  const fg = accentText[slug ?? ''] ?? exp?.color
 
   if (!exp) {
     return (
@@ -161,7 +170,7 @@ export default function ExperienceDetail() {
   }
 
   return (
-    <div className="min-h-screen" style={{ background: '#0A0908' }}>
+    <main className="min-h-screen" style={{ background: '#0A0908' }}>
       <div className="px-6 sm:px-10 py-6 flex items-center justify-between border-b border-[#E8DDD0]/10">
         <Link
           to="/"
@@ -183,7 +192,7 @@ export default function ExperienceDetail() {
 
       <div className="px-6 sm:px-10 pt-16 pb-10 max-w-5xl mx-auto">
         <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
-          <p className="uppercase tracking-widest text-sm mb-2" style={{ color: exp.color, opacity: 0.85, fontSize: '11px', letterSpacing: '0.28em', fontWeight: 600 }}>
+          <p className="uppercase tracking-widest text-sm mb-2" style={{ color: fg, fontSize: '11px', letterSpacing: '0.28em', fontWeight: 600 }}>
             {exp.period[lang]}
           </p>
           <h1 className="font-black uppercase leading-none tracking-tight mb-3" style={{ fontSize: 'clamp(3rem, 10vw, 120px)', color: '#E8DDD0' }}>
@@ -207,7 +216,7 @@ export default function ExperienceDetail() {
               style={{ background: 'linear-gradient(160deg, rgba(228,0,43,0.09) 0%, rgba(232,224,213,0.02) 100%)', border: '1px solid rgba(228,0,43,0.3)', textDecoration: 'none' }}
             >
               <div>
-                <p className="uppercase" style={{ color: '#E4002B', fontSize: '9px', letterSpacing: '0.3em', fontWeight: 700, marginBottom: '6px' }}>
+                <p className="uppercase" style={{ color: '#FF6B83', fontSize: '10px', letterSpacing: '0.3em', fontWeight: 700, marginBottom: '6px' }}>
                   {lang === 'da' ? 'Officiel anbefaling' : 'Official recommendation'}
                 </p>
                 <p style={{ color: '#E8DDD0', opacity: 0.85, fontSize: '14px', fontWeight: 500 }}>
@@ -253,7 +262,7 @@ export default function ExperienceDetail() {
               transition={{ duration: 0.5, delay: 0.3 + i * 0.1 }}
               className="rounded-[20px] border border-[#E8DDD0]/15 p-6"
             >
-              <h2 className="font-bold uppercase tracking-widest text-sm mb-4" style={{ color: exp.color }}>
+              <h2 className="font-bold uppercase tracking-widest text-sm mb-4" style={{ color: fg }}>
                 {section.title[lang]}
               </h2>
               <ul className="space-y-3">
@@ -298,6 +307,6 @@ export default function ExperienceDetail() {
           </motion.div>
         )}
       </div>
-    </div>
+    </main>
   )
 }
