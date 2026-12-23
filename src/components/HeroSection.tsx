@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import FadeIn from './FadeIn'
 import Magnet from './Magnet'
+import Picture from './Picture'
 import ContactButton from './ContactButton'
 import { useLang } from '../contexts/LanguageContext'
 import { t } from '../translations'
@@ -33,18 +34,28 @@ function FlipAvatar({ className }: { className?: string }) {
         style={{ transformStyle: 'preserve-3d', position: 'relative' }}
         className="w-full h-full"
       >
-        <img
-          src={IMG_FRONT}
+        <Picture
+          name="portrait"
+          widths={[400, 800]}
+          formats={['webp']}
+          fallback={IMG_FRONT}
           alt="Alireza Makvandi"
-          {...{ fetchpriority: 'high' }}
-          decoding="async"
+          width={800}
+          height={1000}
+          sizes="(min-width: 640px) 400px, 80vw"
+          priority
           className="w-full h-full object-cover"
           style={{ backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden' }}
         />
-        <img
-          src={IMG_BACK}
+        <Picture
+          name="cartoon"
+          widths={[400, 800]}
+          formats={['webp']}
+          fallback={IMG_BACK}
           alt="Alireza Makvandi"
-          loading="lazy"
+          width={800}
+          height={640}
+          sizes="(min-width: 640px) 400px, 80vw"
           className="absolute inset-0 w-full h-full object-cover"
           style={{ backfaceVisibility: 'hidden', WebkitBackfaceVisibility: 'hidden', transform: 'rotateY(180deg)' }}
         />

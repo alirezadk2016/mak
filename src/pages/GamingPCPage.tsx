@@ -1,3 +1,4 @@
+import Picture from '../components/Picture'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ArrowLeft } from 'lucide-react'
@@ -86,7 +87,7 @@ export default function GamingPCPage() {
         className="w-full rounded-[24px] sm:rounded-[32px] overflow-hidden mb-10 sm:mb-14"
         style={{ maxHeight: '520px' }}
       >
-        <img src="/gaming-pc.jpeg" alt="Gaming PC Build" className="w-full h-full object-cover" style={{ maxHeight: '520px' }} />
+        <Picture name="gaming-pc" widths={[640, 1000, 1600]} fallback="/gaming-pc.jpeg" alt="Gaming PC Build" width={1600} height={1200} sizes="(min-width: 1024px) 1000px, 92vw" className="w-full h-full object-cover" style={{ maxHeight: '520px' }} />
       </motion.div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-16">

@@ -1,3 +1,11 @@
+import Picture from './Picture'
+
+const SHOTS: Record<string, string> = {
+  '/projects/elite-vask.webp': 'elite-vask',
+  '/projects/mak-painting.webp': 'mak-painting',
+  '/projects/kestro.webp': 'kestro',
+}
+
 type Props = {
   src: string
   alt: string
@@ -31,7 +39,20 @@ export default function BrowserShot({ src, alt, url, className = '' }: Props) {
         </span>
         <span className="w-[42px]" />
       </div>
-      <img src={src} alt={alt} loading="lazy" className="w-full flex-1 min-h-0 object-cover object-top" />
+      {SHOTS[src] ? (
+        <Picture
+          name={SHOTS[src]}
+          widths={[720, 1440]}
+          fallback={src}
+          alt={alt}
+          width={1440}
+          height={810}
+          sizes="(min-width: 1024px) 560px, (min-width: 640px) 45vw, 92vw"
+          className="w-full flex-1 min-h-0 object-cover object-top"
+        />
+      ) : (
+        <img src={src} alt={alt} loading="lazy" className="w-full flex-1 min-h-0 object-cover object-top" />
+      )}
     </div>
   )
 }

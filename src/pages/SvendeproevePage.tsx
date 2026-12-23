@@ -1,3 +1,4 @@
+import Picture from '../components/Picture'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ArrowLeft } from 'lucide-react'
@@ -100,9 +101,14 @@ export default function SvendeproevePage() {
           className="rounded-[24px] overflow-hidden border border-[#E8DDD0]/15 mb-16"
           style={{ aspectRatio: '16/7' }}
         >
-          <img
-            src="/photo_2026-05-08_09-04-19.jpg"
+          <Picture
+            name="server-room"
+            widths={[640, 960]}
+            fallback="/photo_2026-05-08_09-04-19.jpg"
             alt="Server room"
+            width={960}
+            height={1280}
+            sizes="(min-width: 1024px) 1000px, 92vw"
             className="w-full h-full object-cover"
           />
         </motion.div>

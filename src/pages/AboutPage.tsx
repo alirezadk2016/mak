@@ -1,3 +1,4 @@
+import Picture from '../components/Picture'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import {
@@ -175,9 +176,14 @@ export default function AboutPage() {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="flex-shrink-0"
           >
-            <img
-              src={IMG}
+            <Picture
+              name="portrait"
+              widths={[400, 800]}
+              fallback={IMG}
               alt="Alireza Makvandi"
+              width={800}
+              height={1000}
+              sizes="160px"
               className="w-28 h-28 sm:w-40 sm:h-40 rounded-full object-cover"
               style={{ border: '1px solid rgba(232,224,213,0.15)' }}
             />
