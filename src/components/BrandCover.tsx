@@ -69,8 +69,8 @@ export default function BrandCover({ name, sub, accent, className = '', compact 
         </span>
         {sub && !compact && (
           <span
-            className="text-center"
-            style={{ color: '#E8DDD0', opacity: 0.6, fontSize: '10px', letterSpacing: '0.26em', textTransform: 'uppercase' }}
+            className="text-center max-w-[90%]"
+            style={{ color: '#E8DDD0', opacity: 0.72, fontSize: '10px', letterSpacing: '0.2em', lineHeight: 1.5, textTransform: 'uppercase' }}
           >
             {sub}
           </span>
