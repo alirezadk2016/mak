@@ -73,7 +73,7 @@ export default function ColophonPage() {
           </p>
           <h1
             className="hero-heading font-black uppercase leading-none mb-8"
-            style={{ fontSize: 'clamp(2.2rem, 7vw, 5rem)', letterSpacing: '-0.03em' }}
+            style={{ fontSize: 'clamp(2.2rem, 7vw, 5rem)', letterSpacing: '-0.01em' }}
           >
             {da ? 'Om dette website' : 'About this website'}
           </h1>

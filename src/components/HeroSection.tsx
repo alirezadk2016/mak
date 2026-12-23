@@ -334,7 +334,7 @@ export default function HeroSection() {
                     <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-400" />
                   </span>
                   <span style={{ color: '#6ee7b7', fontSize: '9px', letterSpacing: '0.3em', textTransform: 'uppercase', fontWeight: 600 }}>
-                    {lang === 'da' ? 'Klar til nye muligheder' : 'Open to opportunities'}
+                    {lang === 'da' ? 'Kan starte straks · hele Danmark' : 'Available now · open to relocate'}
                   </span>
                 </div>
                 <p style={{ color: '#E8DDD0', opacity: 0.78, fontSize: '13px', fontWeight: 300, lineHeight: 1.6 }}>
@@ -361,7 +361,7 @@ export default function HeroSection() {
                     <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-400" />
                   </span>
                   <span style={{ color: '#6ee7b7', fontSize: '10px', letterSpacing: '0.32em', textTransform: 'uppercase', fontWeight: 600 }}>
-                    {lang === 'da' ? 'Klar til nye muligheder' : 'Open to opportunities'}
+                    {lang === 'da' ? 'Kan starte straks · hele Danmark' : 'Available now · open to relocate'}
                   </span>
                 </div>
               </FadeIn>
@@ -422,7 +422,6 @@ export default function HeroSection() {
                     lang === 'da' ? 'Nyuddannet 2026' : 'Newly qualified 2026',
                     'Aarhus Tech',
                     'YouSee · Fourcom',
-                    lang === 'da' ? 'Kan starte straks' : 'Available now',
                   ].map((chip) => (
                     <span key={chip} className="hero-chip">
                       {chip}

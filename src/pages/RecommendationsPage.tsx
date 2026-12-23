@@ -51,7 +51,7 @@ export default function RecommendationsPage() {
           </div>
           <h1
             className="hero-heading font-black uppercase leading-none mb-6"
-            style={{ fontSize: 'clamp(2.6rem, 9vw, 7rem)', letterSpacing: '-0.03em' }}
+            style={{ fontSize: 'clamp(2.6rem, 9vw, 7rem)', letterSpacing: '-0.01em' }}
           >
             {tx.heading}
           </h1>

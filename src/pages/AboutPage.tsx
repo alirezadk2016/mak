@@ -188,7 +188,7 @@ export default function AboutPage() {
             </p>
             <h1
               className="hero-heading font-black uppercase leading-none"
-              style={{ fontSize: 'clamp(2.6rem, 8vw, 5.5rem)', letterSpacing: '-0.03em' }}
+              style={{ fontSize: 'clamp(2.6rem, 8vw, 5.5rem)', letterSpacing: '-0.01em' }}
             >
               Alireza
               <span className="block" style={{ fontWeight: 500, fontSize: '0.86em', marginTop: '0.08em', letterSpacing: '0.015em' }}>
