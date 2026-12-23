@@ -62,17 +62,19 @@ section[id] {
   }
 }
 
+/* Seamless loop: the gradient starts and ends on the same colour and travels
+   exactly one tile (200% size, 200% shift), so no hard seam appears in the text. */
 @keyframes smartShimmer {
-  0% { background-position: 200% 0; }
-  100% { background-position: -200% 0; }
+  0% { background-position: 0% 0; }
+  100% { background-position: 200% 0; }
 }
 
 /* Display heading: warm metallic gradient with a slow gold sheen drifting across */
 .hero-heading {
   font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
-  background: linear-gradient(105deg, #EDE8DF 0%, #B8AD9C 32%, #E8DCC4 46%, #C9A96E 50%, #E8DCC4 54%, #9A8F80 70%, #7A7168 100%);
-  background-size: 250% 100%;
+  background: linear-gradient(105deg, #A89D8C 0%, #EDE8DF 24%, #E8DCC4 42%, #C9A96E 50%, #E8DCC4 58%, #EDE8DF 76%, #A89D8C 100%);
+  background-size: 200% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;

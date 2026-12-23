@@ -52,7 +52,7 @@ export default function GlossaryTermPage() {
           </span>
           <h1
             className="hero-heading font-black uppercase leading-none mt-3 mb-2"
-            style={{ fontSize: 'clamp(2.6rem, 9vw, 6rem)', letterSpacing: '-0.03em' }}
+            style={{ fontSize: 'clamp(2.6rem, 9vw, 6rem)', letterSpacing: '-0.01em' }}
           >
             {term.name}
           </h1>

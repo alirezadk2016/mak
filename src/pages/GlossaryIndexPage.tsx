@@ -42,7 +42,7 @@ export default function GlossaryIndexPage() {
           </p>
           <h1
             className="hero-heading font-black uppercase leading-none mb-6"
-            style={{ fontSize: 'clamp(2.6rem, 9vw, 6.5rem)', letterSpacing: '-0.03em' }}
+            style={{ fontSize: 'clamp(2.6rem, 9vw, 6.5rem)', letterSpacing: '-0.01em' }}
           >
             {lang === 'da' ? 'IT-ordbog' : 'IT Glossary'}
           </h1>
