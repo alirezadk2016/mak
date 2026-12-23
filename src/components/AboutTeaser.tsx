@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { useNavigate } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
+import Picture from './Picture'
 import FadeIn from './FadeIn'
 import { useLang } from '../contexts/LanguageContext'
 
@@ -58,9 +59,14 @@ export default function AboutTeaser() {
         <div className="flex flex-col sm:flex-row gap-8 sm:gap-12 items-start">
           {/* Avatar */}
           <FadeIn delay={0.1} y={20}>
-            <img
-              src={IMG}
+            <Picture
+              name="portrait"
+              widths={[400, 800]}
+              fallback={IMG}
               alt="Alireza Makvandi"
+              width={800}
+              height={1000}
+              sizes="128px"
               className="w-24 h-24 sm:w-32 sm:h-32 rounded-full object-cover flex-shrink-0"
               style={{ border: '1px solid rgba(232,224,213,0.15)' }}
             />

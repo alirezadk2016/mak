@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
 import FadeIn from './FadeIn'
-import SmartImage from './SmartImage'
+import Picture from './Picture'
 import BrandCover from './BrandCover'
 import BrowserShot from './BrowserShot'
 import { useLang } from '../contexts/LanguageContext'
@@ -126,13 +126,15 @@ function ProjectCard({ project, index, lang, btnLabel, wide = false }: {
             {project.shot ? (
               <BrowserShot src={project.shot.src} alt={project.shot.alt[lang]} url={project.shot.url} className="w-full h-full" />
             ) : project.img ? (
-              <SmartImage
-                src={project.img}
+              <Picture
+                name={project.img === '/gaming-pc.jpeg' ? 'gaming-pc' : 'server-room'}
+                widths={project.img === '/gaming-pc.jpeg' ? [640, 1000, 1600] : [640, 960]}
+                fallback={project.img}
                 alt={project.name}
-                label={project.name}
-                accent={accent}
-                className="w-full h-full"
-                imgClassName="w-full h-full object-cover object-top"
+                width={project.img === '/gaming-pc.jpeg' ? 1600 : 960}
+                height={project.img === '/gaming-pc.jpeg' ? 1200 : 1280}
+                sizes="(min-width: 1024px) 560px, (min-width: 640px) 45vw, 92vw"
+                className="w-full h-full object-cover object-top"
               />
             ) : (
               <BrandCover
